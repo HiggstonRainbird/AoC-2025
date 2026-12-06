@@ -11,3 +11,4 @@ There's also a utilities file, `Ulitities.nb`, with some functions that proved u
 * Day 2: Gift Shop
 * Day 3: Lobby
 * Day 4: Printing Department
+* Day 5: Cafeteria
