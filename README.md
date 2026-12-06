@@ -9,3 +9,4 @@ There's also a utilities file, `Ulitities.nb`, with some functions that proved u
 
 * Day 1: Secret Entrance
 * Day 2: Gift Shop
+* Day 3: Lobby
