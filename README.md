@@ -14,3 +14,5 @@ There's also a utilities file, `Ulitities.nb`, with some functions that proved u
 * Day 5: Cafeteria
 * Day 6: Trash Compactor
 * Day 7: Laboratories
+* Day 8: Playground
+* **Day 9: Movie Theater** (Uses Mathematica's image transformation functions)
